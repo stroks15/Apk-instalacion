@@ -1,7 +1,7 @@
 {
   "version": 1,
   "repo": "stroks15/Apk-instalacion",
-  "updatedAt": "2026-12-15T12:36:42Z",
+  "updatedAt": "2026-12-15T13:35:31Z",
   "apps": [
     {
       "packageName": "com.dexter.googlelleno",
@@ -17,24 +17,24 @@
     {
       "packageName": "com.stroks.instalador",
       "appName": "Instalador",
-      "versionCode": 25,
+      "versionCode": 35,
       "versionName": "1.0.0",
-      "apkUrl": "https://media.githubusercontent.com/media/stroks15/Apk-instalacion/main/apks/com.stroks.instalador-v25.apk",
+      "apkUrl": "https://media.githubusercontent.com/media/stroks15/Apk-instalacion/main/apks/com.stroks.instalador-v35.apk",
       "iconUrl": "https://raw.githubusercontent.com/stroks15/Apk-instalacion/main/icons/com.stroks.instalador.png",
-      "sha256": "55f131a2ce597f14038d1c913972a727e1b8b2af3ce4893270052d43d747f0d0",
-      "updatedAt": "2026-12-15T12:36:42Z",
-      "fileName": "com.stroks.instalador-v25.apk"
+      "sha256": "0516c077d2230e6c886c198d4271bdf3aaebc9edededc6d5a730adcdc181782f",
+      "updatedAt": "2026-12-15T13:35:31Z",
+      "fileName": "com.stroks.instalador-v35.apk"
     },
     {
       "packageName": "com.stroks.admin",
       "appName": "Panel Admin",
-      "versionCode": 25,
+      "versionCode": 35,
       "versionName": "1.0.0",
-      "apkUrl": "https://media.githubusercontent.com/media/stroks15/Apk-instalacion/main/apks/com.stroks.admin-v25.apk",
+      "apkUrl": "https://media.githubusercontent.com/media/stroks15/Apk-instalacion/main/apks/com.stroks.admin-v35.apk",
       "iconUrl": "https://raw.githubusercontent.com/stroks15/Apk-instalacion/main/icons/com.stroks.admin.png",
-      "sha256": "741817158ebf8b53b8bcbdaec69775a6ad2b99f63558dd67da37b0c1368cf7d2",
-      "updatedAt": "2026-12-15T12:36:42Z",
-      "fileName": "com.stroks.admin-v25.apk"
+      "sha256": "23cfef8da774978e709f832a1b386f8030a5149b4d90fcede951447e32a89a6a",
+      "updatedAt": "2026-12-15T13:35:31Z",
+      "fileName": "com.stroks.admin-v35.apk"
     }
   ]
 }
