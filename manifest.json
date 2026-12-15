@@ -1,1 +1,37 @@
-{"apps":[{"apkUrl":"https://raw.githubusercontent.com/stroks15/Apk-instalacion/main/apks/dexter-google-lleno-v0.4.0.apk","appName":"Dexter Google Lleno Solution","iconUrl":"https://raw.githubusercontent.com/stroks15/Apk-instalacion/main/icons/com.dexter.googlelleno.png","packageName":"com.dexter.googlelleno","sha256":"d2c60e1c93378472f850a05bd035a0e1c53af7075cd58abdbc2bbdb6ee6cbd27","updatedAt":"2026-12-03T10:00:00Z","versionCode":2,"versionName":"0.4.0"}],"repo":"stroks15/Apk-instalacion","updatedAt":"2026-12-03T10:00:00Z","version":1}
+{
+  "version": 1,
+  "repo": "stroks15/Apk-instalacion",
+  "updatedAt": "2026-12-15T11:50:27Z",
+  "apps": [
+    {
+      "packageName": "com.dexter.googlelleno",
+      "appName": "Dexter Google Lleno Solution",
+      "versionCode": 2,
+      "versionName": "0.4.0",
+      "apkUrl": "https://raw.githubusercontent.com/stroks15/Apk-instalacion/main/apks/dexter-google-lleno-v0.4.0.apk",
+      "iconUrl": "https://raw.githubusercontent.com/stroks15/Apk-instalacion/main/icons/com.dexter.googlelleno.png",
+      "sha256": "d2c60e1c93378472f850a05bd035a0e1c53af7075cd58abdbc2bbdb6ee6cbd27",
+      "updatedAt": "2026-12-03T10:00:00Z"
+    },
+    {
+      "packageName": "com.stroks.instalador",
+      "appName": "Instalador",
+      "versionCode": 1,
+      "versionName": "1.0.0",
+      "apkUrl": "https://media.githubusercontent.com/media/stroks15/Apk-instalacion/main/apks/com.stroks.instalador-v1.apk",
+      "iconUrl": "https://raw.githubusercontent.com/stroks15/Apk-instalacion/main/icons/com.stroks.instalador.png",
+      "sha256": "bb78f5d8a59d1e881c2f6722434db4f24d9f2de64b183efc095390db7c955877",
+      "updatedAt": "2026-12-15T11:50:27Z"
+    },
+    {
+      "packageName": "com.stroks.admin",
+      "appName": "Panel Admin",
+      "versionCode": 1,
+      "versionName": "1.0.0",
+      "apkUrl": "https://media.githubusercontent.com/media/stroks15/Apk-instalacion/main/apks/com.stroks.admin-v1.apk",
+      "iconUrl": "https://raw.githubusercontent.com/stroks15/Apk-instalacion/main/icons/com.stroks.admin.png",
+      "sha256": "ce6b81e91c8c50254717e81c41210b73599ded2b9a38c8f63c8663c16008fb26",
+      "updatedAt": "2026-12-15T11:50:27Z"
+    }
+  ]
+}
